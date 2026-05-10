@@ -1,0 +1,6 @@
+{
+  "name": "Code Reformer",
+  "description": "An assistant for precisely modifying and previewing code changes while preserving context.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
